@@ -4,10 +4,10 @@ const PASSOS = {
   {
    "i": "d-ajustes",
    "r": [
-    2.08,
-    12.19,
-    95.11,
-    36.36
+    3,
+    14.99,
+    93.17,
+    46.15
    ],
    "t": "Tudo começa pela pasta de dados",
    "p": "Na primeira abertura você cria uma pasta nova ou conecta a que já usa. Nela ficam a planilha, os perfis e a aparência."
@@ -15,10 +15,10 @@ const PASSOS = {
   {
    "i": "d-dashboard",
    "r": [
-    30.6,
-    89.57,
-    38.81,
-    9.43
+    28.38,
+    89.04,
+    43.25,
+    8.82
    ],
    "t": "O dock leva a cada tela",
    "p": "Passe o mouse para ver o nome e clique para abrir. “Mais” mostra o menu completo."
@@ -26,10 +26,10 @@ const PASSOS = {
   {
    "i": "d-dashboard",
    "r": [
-    88.51,
-    1.89,
-    9.99,
-    7.38
+    87.56,
+    3.21,
+    10.11,
+    6.42
    ],
    "t": "Um perfil para cada pessoa",
    "p": "Ana e Bruno usam a mesma planilha. Cada lançamento guarda quem o fez, e cada perfil tem as próprias preferências."
@@ -37,10 +37,10 @@ const PASSOS = {
   {
    "i": "d-estrutura",
    "r": [
-    2.08,
-    12.47,
-    31.92,
-    55.64
+    3,
+    15.24,
+    30.39,
+    61.9
    ],
    "t": "Cadastre contas e categorias",
    "p": "Banco, carteira e cartão, com o saldo inicial. As categorias já vêm prontas e podem ser mudadas."
@@ -48,10 +48,10 @@ const PASSOS = {
   {
    "i": "d-lancamento",
    "r": [
-    2.08,
-    12.47,
-    95.11,
-    86.53
+    3,
+    15.24,
+    93.17,
+    83.66
    ],
    "t": "Registre uma compra parcelada",
    "p": "Valor da parcela, conta, categoria e número de vezes. O Esmerion distribui as parcelas pelos meses seguintes."
@@ -59,10 +59,10 @@ const PASSOS = {
   {
    "i": "d-transacoes",
    "r": [
-    3.31,
-    20.96,
-    93.37,
-    59.61
+    4.42,
+    25,
+    90.33,
+    58.68
    ],
    "t": "Confira o mês em Transações",
    "p": "Filtre por conta, tipo ou texto. Edite, exclua ou marque como efetivado o que estava pendente."
@@ -70,10 +70,10 @@ const PASSOS = {
   {
    "i": "d-dashboard",
    "r": [
-    2.08,
-    12.47,
-    95.11,
-    17.85
+    3,
+    15.24,
+    93.17,
+    17.67
    ],
    "t": "Veja o resumo do mês",
    "p": "Despesas, saldo do orçamento, receitas, projeção e a categoria que mais pesou."
@@ -81,10 +81,10 @@ const PASSOS = {
   {
    "i": "d-dashboard",
    "r": [
-    57.8,
-    33.1,
-    38.8,
-    41.8
+    57.93,
+    34.52,
+    38.24,
+    47.59
    ],
    "t": "Descubra onde o orçamento aperta",
    "p": "O traço marca o limite. A etiqueta muda quando a categoria se aproxima dele ou passa."
@@ -92,10 +92,10 @@ const PASSOS = {
   {
    "i": "d-poupanca",
    "r": [
-    2.08,
-    63.87,
-    95.11,
-    25.29
+    3,
+    59.65,
+    93.17,
+    27.01
    ],
    "t": "Acompanhe o que você guardou",
    "p": "Informe o valor aplicado e o valor atual. O Esmerion calcula o lucro e a rentabilidade."
@@ -103,10 +103,10 @@ const PASSOS = {
   {
    "i": "d-trabalho",
    "r": [
-    2.08,
-    24.22,
-    95.11,
-    63.2
+    3,
+    28.74,
+    93.17,
+    70.16
    ],
    "t": "Organize a escala de trabalho",
    "p": "O calendário marca trabalho, folga, salário e fatura do cartão. Um alarme avisa antes do início do turno."
@@ -114,10 +114,10 @@ const PASSOS = {
   {
    "i": "d-avisos",
    "r": [
-    2.08,
-    23.75,
-    95.11,
-    66.92
+    3,
+    30.21,
+    93.17,
+    68.69
    ],
    "t": "Deixe recados no quadro",
    "p": "Post-its coloridos por perfil. Arraste para mover e puxe o canto para mudar o tamanho."
@@ -125,10 +125,10 @@ const PASSOS = {
   {
    "i": "d-mobile",
    "r": [
-    2.08,
-    12.47,
-    95.84,
-    76.68
+    3,
+    15.24,
+    94,
+    71.39
    ],
    "t": "Receba o que foi lançado no celular",
    "p": "Os arquivos enviados pelo telefone aparecem aqui. Você confere e inclui na planilha, sem duplicar."
@@ -136,23 +136,34 @@ const PASSOS = {
   {
    "i": "d-personalizacao",
    "r": [
-    2.08,
-    41.77,
-    95.11,
-    25.64
+    3,
+    41.58,
+    93.17,
+    27.41
    ],
    "t": "Deixe com a sua cara",
    "p": "Tema, cores, fundo e a curvatura do dock. Tudo fica salvo no seu perfil."
+  },
+  {
+   "i": "d-vidro",
+   "r": [
+    4.42,
+    30.75,
+    43.25,
+    47.06
+   ],
+   "t": "Escolha o vidro",
+   "p": "Do ultratransparente ao fosco, com prévia na hora. A escolha vale para o programa todo e também no celular."
   }
  ],
  "cel": [
   {
    "i": "m-dashboard",
    "r": [
-    3.5,
-    10.48,
-    92.99,
-    41.33
+    4.44,
+    12.18,
+    91.11,
+    46.87
    ],
    "t": "O mesmo resumo, no bolso",
    "p": "Os números do mês aparecem ao abrir, com os mesmos cálculos do computador."
@@ -160,10 +171,10 @@ const PASSOS = {
   {
    "i": "m-dashboard",
    "r": [
-    2.5,
-    89.3,
-    95.0,
-    9.7
+    3.33,
+    89.45,
+    93.33,
+    8.93
    ],
    "t": "O dock fica sempre à mão",
    "p": "Home, novo lançamento, funções, ajustes e perfil num toque."
@@ -171,10 +182,10 @@ const PASSOS = {
   {
    "i": "m-novo",
    "r": [
-    3.5,
-    10.48,
-    92.99,
-    88.52
+    4.44,
+    12.18,
+    91.11,
+    86.72
    ],
    "t": "Lance na hora da compra",
    "p": "Tipo, data, valor, conta e categoria. Funciona sem sinal."
@@ -182,10 +193,10 @@ const PASSOS = {
   {
    "i": "m-transacoes",
    "r": [
-    3.5,
-    10.48,
-    92.99,
-    88.52
+    4.44,
+    12.18,
+    91.11,
+    86.72
    ],
    "t": "Consulte e corrija",
    "p": "Busque por descrição, conta ou categoria e toque num lançamento para editar."
@@ -193,10 +204,10 @@ const PASSOS = {
   {
    "i": "m-ajustes",
    "r": [
-    3.5,
-    39.73,
-    92.99,
-    59.27
+    4.44,
+    10.28,
+    91.11,
+    69.28
    ],
    "t": "Traga os dados do computador",
    "p": "Conecte a planilha e as configurações da mesma pasta usada no Esmerion Desktop. Um resumo aparece antes de trocar qualquer dado."
@@ -204,10 +215,10 @@ const PASSOS = {
   {
    "i": "m-enviar",
    "r": [
-    3.5,
-    10.48,
-    92.99,
-    70.93
+    4.44,
+    12.18,
+    91.11,
+    86.72
    ],
    "t": "Envie de volta ao computador",
    "p": "Selecione os lançamentos novos e salve o arquivo na pasta de dados. Reenviar o mesmo lançamento não duplica."
@@ -215,10 +226,10 @@ const PASSOS = {
   {
    "i": "m-trabalho",
    "r": [
-    0.7,
-    8.73,
-    98.6,
-    90.27
+    4.44,
+    22.46,
+    91.11,
+    55.21
    ],
    "t": "O alarme toca com o app fechado",
    "p": "O celular avisa antes do turno, conforme a sua escala. Você autoriza as notificações se quiser usar."
@@ -226,13 +237,24 @@ const PASSOS = {
   {
    "i": "m-personalizacao",
    "r": [
-    7.35,
-    20.23,
-    85.3,
-    12.8
+    4.44,
+    37.75,
+    91.11,
+    34.78
    ],
    "t": "Escolha a forma do dock",
    "p": "De reta a cápsula, com ajuste fino, como no computador."
+  },
+  {
+   "i": "m-vidro",
+   "r": [
+    7,
+    32,
+    86,
+    50
+   ],
+   "t": "Escolha o vidro",
+   "p": "Arraste para deixar o aplicativo mais transparente ou mais fosco. Vale também no computador."
   }
  ]
 };

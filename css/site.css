@@ -106,3 +106,60 @@ summary{cursor:pointer;padding:18px 0;font-weight:650;font-size:1.12rem}details>
 .lista,.sis{grid-template-columns:1fr}.sis article+article{border-left:0;border-top:1px solid var(--linha)}.guia{gap:32px}.guia aside{position:static}.passos{columns:1}.palco{aspect-ratio:auto}.fala{order:-1;min-height:232px}.fala h2{font-size:1.4rem}.fala .acoes{padding-top:14px}.tour{gap:20px}.palco.fone{height:max(300px,calc(100vh - 560px + 120px))}.tour-pg{padding-top:22px}.tour-cab{margin-bottom:16px;gap:12px}.brinca,.proj{gap:12px}}
 @media(max-width:560px){.dock a{min-width:0;flex:1 1 0;padding-inline:9px;font-size:.78rem}.dock{width:calc(100% - 24px)}.boneco{height:190px}.brinca,.proj{grid-template-columns:minmax(0,1fr)}.brinca .txt,.proj .txt{padding-bottom:8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== Visual em vidro: o mesmo fundo e o mesmo material do aplicativo.
+   --v-b (-1..0) deixa mais transparente; --v-c (0..1) deixa mais fosco. Ver site.js. ===== */
+:root{color-scheme:dark;--v-b:0;--v-c:0;--gelo:#020b12;--tinta:#eef8f6;--tinta2:#bcd3d2;--linha:rgba(255,255,255,.15);--ui-text:#eef8f6;--ui-text-2:#bcd3d2;--ui-line:rgba(255,255,255,.22);--cor-acento:#5fe0cb;--accent-dark:#0b7468;
+  --tom:#08202c;--luz:rgba(255,255,255,.17);
+  --vidro:linear-gradient(168deg,rgba(255,255,255,.09),transparent 42%),color-mix(in srgb,var(--tom) calc((44 + 30*var(--v-b) + 50*var(--v-c))*1%),transparent);
+  --aresta:inset 0 1px 0 rgba(255,255,255,calc(.46 - .2*var(--v-b) - .28*var(--v-c))),inset 1px 0 0 rgba(255,255,255,.1),inset 0 -1px 0 rgba(255,255,255,.14);
+  --sombra:0 26px 60px -24px rgba(0,0,0,.65);
+  --desfoque:blur(calc((22 + 12*var(--v-b) + 8*var(--v-c))*1px)) saturate(1.6)}
+body{background:var(--gelo)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60vw 60vh at 10% 6%,rgba(20,184,166,.2),transparent 70%),linear-gradient(rgba(3,12,20,.3),rgba(3,12,20,.3)),url(../img/fundo.webp) center/cover}
+a{color:var(--tur)}code{background:rgba(255,255,255,.12)}
+.topo,.painel,.mar .lim,.lista,.sis,.brinca,.fim,.guia aside nav,.guia .prosa section,.perg,#webapp,#webapp~.faixa,.tour-pg .fala,.envio{background:var(--vidro);border:1px solid var(--luz);box-shadow:var(--aresta),var(--sombra);-webkit-backdrop-filter:var(--desfoque);backdrop-filter:var(--desfoque)}
+/* topo flutuante */
+.topo{top:12px;width:min(1180px,100% - 24px);margin:12px auto 0;padding:8px 10px 8px 16px;border-radius:999px}
+html{scroll-padding-top:100px}
+/* botões */
+.bt{border-width:1px;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 22px -12px rgba(0,0,0,.7)}
+.bt-p{background:linear-gradient(180deg,#128a7c,#0b7468);border-color:rgba(255,255,255,.22);color:#fff}.bt-p:hover{background:linear-gradient(180deg,#159a8b,#0c7f72)}
+.bt-c{background:linear-gradient(180deg,#ff917f,#ff7a66);border-color:rgba(255,255,255,.3)}.bt-c:hover{background:#ff9c8c}
+.bt-v,.bt-s{background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.08));border-color:rgba(255,255,255,.24);color:#fff}.bt-v:hover,.bt-s:hover{background:rgba(255,255,255,.24)}
+/* abertura: as telas ficam numa moldura de vidro */
+.hero{padding-top:64px;overflow:visible}
+.hero-i{padding-right:7%}
+.tela,.hero-i .tela,.corte{border:10px solid rgba(255,255,255,.1);border-radius:28px;background-clip:padding-box;box-shadow:0 0 0 1px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.4),0 40px 80px -30px rgba(0,0,0,.8)}
+.hero-i .tela{border-bottom:10px solid rgba(255,255,255,.1)}
+.cel{bottom:-5%;border:6px solid rgba(190,225,225,.3);border-radius:34px;box-shadow:0 0 0 1px rgba(255,255,255,.28),0 34px 60px -14px rgba(0,0,0,.85)}
+.corte{aspect-ratio:688/534;background-image:url(../img/d-categorias.webp);background-size:cover;background-position:center;background-origin:padding-box}
+/* seções em painel */
+.mar{background:none;padding:0}.mar .lim{border-radius:34px;padding:clamp(28px,4.5vw,60px)}
+.rota{margin-bottom:24px}
+.lista{border-radius:30px;padding:10px clamp(20px,3vw,40px);column-gap:56px}.lista div:nth-child(-n+2){border-top:0}
+.brinca,.perg,.fim,#webapp,#webapp~.faixa{border-radius:34px;padding:clamp(26px,4vw,52px);margin-top:clamp(56px,8vw,104px)}
+.brinca{padding-bottom:0}.fim{margin-bottom:clamp(48px,6vw,80px)}#webapp~.faixa,.perg+.fim{margin-top:28px}
+.perg details:last-of-type,#webapp details:last-of-type,#webapp~.faixa details:last-of-type{border-bottom:0}.perg details:last-of-type summary{padding-bottom:0}.perg details[open]:last-of-type summary{padding-bottom:18px}
+.rot{font-weight:600;margin:22px 0 10px}.desliza output{color:var(--tur);margin-left:8px}
+.curvas button,.abas button{background:linear-gradient(180deg,rgba(255,255,255,.17),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.2);color:var(--tinta);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.curvas button[aria-pressed=true],.abas button[aria-pressed=true]{background:linear-gradient(180deg,#128a7c,#0b7468);border-color:rgba(255,255,255,.26);color:#fff}
+.desliza input{appearance:none;-webkit-appearance:none;height:30px;background:none;cursor:pointer}
+.desliza input::-webkit-slider-runnable-track{height:7px;border-radius:9px;background:rgba(255,255,255,.24)}.desliza input::-moz-range-track{height:7px;border-radius:9px;background:rgba(255,255,255,.24)}
+.desliza input::-webkit-slider-thumb{-webkit-appearance:none;width:42px;height:27px;margin-top:-10px;border:0;border-radius:14px;background:linear-gradient(#fff,#e3eeec);box-shadow:0 3px 10px rgba(0,0,0,.45)}.desliza input::-moz-range-thumb{width:42px;height:27px;border:0;border-radius:14px;background:#fff}
+/* baixar */
+.sis{border-radius:30px}.sis .meu{background:rgba(20,184,166,.2)}.ver:first-of-type{border-top:0}
+/* guia */
+.guia{gap:36px}.guia aside nav{border-radius:24px;padding:12px 20px;margin-top:20px}.guia .prosa{max-width:none}.guia .prosa section{border-radius:28px;padding:clamp(22px,3vw,38px)}.guia section+section{margin-top:20px;padding-top:clamp(22px,3vw,38px);border-top:1px solid var(--luz)}
+/* tour */
+.tour-pg{background:none}.tour-pg .fala{border-radius:28px;padding:26px}
+.moldura,.palco.fone .moldura{border:0;outline:8px solid rgba(255,255,255,.12);border-radius:16px;box-shadow:0 0 0 9px rgba(255,255,255,.12),0 40px 70px -24px rgba(0,0,0,.8)}.palco.fone .moldura{border-radius:26px}
+.palco{padding:9px}
+/* passo a passo do envio */
+.envio{border-radius:30px;padding:clamp(18px,3vw,34px)}.ge-ok{color:#0b7468}
+/* rodapé e dock (perto da borda da tela o desfoque fica menor e o fundo mais denso) */
+.rodape{border-top-color:rgba(255,255,255,.12)}
+.dock{background:linear-gradient(180deg,rgba(255,255,255,.12),transparent 50%),color-mix(in srgb,#0a474d calc((70 + 24*var(--v-b) + 26*var(--v-c))*1%),transparent);-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6);border-color:rgba(255,255,255,.2);box-shadow:var(--aresta),0 20px 44px -10px rgba(0,0,0,.65)}
+.dock [aria-current]{background:rgba(95,224,203,.26);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+@media(max-width:900px){.lista div:nth-child(2){border-top:1px solid var(--linha)}.hero{padding-top:40px}.cel{border-width:4px;border-radius:20px}.tela,.hero-i .tela,.corte{border-width:6px;border-radius:20px}.hero-i .tela{border-bottom-width:6px}.brinca{padding-bottom:0}.tour-pg .fala{padding:20px}}
+@media(prefers-reduced-transparency:reduce){:root{--v-b:0!important;--v-c:1!important}}

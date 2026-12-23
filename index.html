@@ -9,7 +9,7 @@
 <meta property="og:description" content="Gerenciador financeiro gratuito para Windows, Linux e Android. Funciona sem internet, sem cadastro, e guarda tudo numa planilha no seu computador.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://vianasilva980-oss.github.io/esmerion/img/d-dashboard.webp">
-<meta name="theme-color" content="#0b3a44">
+<meta name="theme-color" content="#03121a">
 <link rel="icon" href="img/favicon.png">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
@@ -19,7 +19,7 @@
 <header class="topo"><a class="marca" href="index.html"><img src="img/logo.png" alt="" width="40" height="40">Esmerion</a><a class="bt bt-p" href="baixar.html">Baixar</a></header>
 <main id="conteudo">
 
-<section class="hero"><svg class="facetas" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path fill="#0b3a44" d="M0 0h1440v760H0z"/><path fill="#0e4a53" d="M0 0h420l-160 250L0 330z"/><path fill="#0a3039" d="M420 0h380L560 300 260 250z"/><path fill="#115a5f" d="M800 0h360l-90 230-510 70z"/><path fill="#0d434c" d="M1160 0h280v300l-370-70z"/><path fill="#0f535a" d="m260 250 300 50-170 260-390 60V330z"/><path fill="#12686a" d="m560 300 510-70-150 330H390z"/><path fill="#0a343d" d="m1070 230 370 70v300l-520-40z"/><path fill="#0b3a44" d="M0 620 390 560l60 200H0z"/><path fill="#0e4c54" d="M390 560h530l-120 200H450z"/><path fill="#115c60" d="m920 560 520 40v160H800z"/></svg>
+<section class="hero">
 <div class="lim hero-g"><div class="hero-t"><h1>Suas finanças numa planilha que é só sua</h1>
 <p>O Esmerion registra receitas, despesas e orçamento no seu computador e no seu celular. Funciona sem internet, sem cadastro e sem anúncios.</p>
 <p class="acoes"><a class="bt bt-c" href="baixar.html">Baixar o Esmerion</a><a class="bt bt-v" href="tour.html">Fazer o tour</a></p></div>
@@ -43,7 +43,9 @@
 <section class="lim faixa"><h2>O que mais ele faz</h2>
 <dl class="lista"><div><dt>Perfis para a família</dt><dd>Cada pessoa tem o próprio perfil, e todo lançamento registra quem o fez.</dd></div><div><dt>Poupança e rendimentos</dt><dd>Informe quanto aplicou e quanto vale hoje para ver o lucro e a rentabilidade.</dd></div><div><dt>Escala de trabalho</dt><dd>Calendário de 5x2, 6x1, 12x36 e outras escalas, com dia do salário, vencimento do cartão e alarme.</dd></div><div><dt>Quadro de avisos</dt><dd>Post-its por perfil para não esquecer uma conta.</dd></div><div><dt>Cálculo de rescisão</dt><dd>Uma estimativa educativa das verbas, com base em regras gerais da CLT. Não substitui a conta oficial.</dd></div><div><dt>Do seu jeito</dt><dd>Tema claro ou escuro, dez cores, imagem de fundo sua e um dock que muda de forma.</dd></div></dl></section>
 
-<section class="lim faixa brinca"><div class="txt"><h2>Experimente o dock</h2><p>A barra no rodapé deste site é a mesma do aplicativo. Mude a curvatura e veja o resultado lá embaixo.</p>
+<section class="lim faixa brinca"><div class="txt"><h2>Experimente o vidro e o dock</h2><p>São os mesmos ajustes do aplicativo. Arraste para mudar o vidro do site inteiro ou a curvatura da barra lá embaixo.</p>
+<label class="desliza"><span>Vidro <output id="vidroNome"></output></span><input type="range" id="vidro" min="0" max="100" value="50"></label>
+<p class="rot">Curvatura do dock</p>
 <div class="curvas" role="group" aria-label="Curvatura do dock"><button type="button" data-c="0">Reta</button><button type="button" data-c="12">Suave</button><button type="button" data-c="28">Arredondada</button><button type="button" data-c="40">Cápsula</button></div>
 <label class="desliza">Ajuste fino<input type="range" id="curva" min="0" max="40" value="40"></label></div>
 <img src="img/esmerion-01_alegria.webp" alt="Esmerion, o personagem do aplicativo, de armadura verde" width="357" height="620" class=boneco loading=lazy></section>
