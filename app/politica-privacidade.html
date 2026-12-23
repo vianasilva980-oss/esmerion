@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de Privacidade — Esmerion</title>
 <meta name="description" content="Política de Privacidade do Esmerion (Desktop e Mobile): gerenciador financeiro pessoal, local e offline.">
-<meta name="esmerion-politica-versao" content="1.1">
+<meta name="esmerion-politica-versao" content="1.2">
 <style>
   :root{ --bg:#071422; --card:#0b2036; --txt:#e6eefb; --txt2:#b8c7de; --muted:#8aa0bf; --line:rgba(130,174,224,.18); --acc:#14b8a6; }
   @media (prefers-color-scheme: light){ :root{ --bg:#f3f6fb; --card:#ffffff; --txt:#0f1f33; --txt2:#2c3f58; --muted:#5b6f8a; --line:rgba(15,31,51,.12); --acc:#0f8f82; } }
@@ -42,15 +42,16 @@
     <div class="logo" aria-hidden="true">E</div>
     <div>
       <h1>Política de Privacidade — Esmerion</h1>
-      <p class="sub">Esmerion Desktop (Windows/Linux) e Esmerion Mobile (Android) · Versão 1.1 · Vigente desde 23 de dezembro de 2026</p>
+      <p class="sub">Esmerion Desktop (Windows/Linux) e Esmerion Mobile (Android) · Versão 1.2 · Vigente desde 23 de dezembro de 2026</p>
     </div>
   </header>
 
   <div class="resumo">
     <b>Resumo em poucas linhas</b>
     <ul>
-      <li>O Esmerion é um gerenciador financeiro <b>pessoal, local e offline</b>. Não tem conta, login, servidor, anúncios nem rastreamento.</li>
+      <li>O Esmerion é um gerenciador financeiro <b>pessoal, local e offline</b>. Não tem conta própria, servidor, anúncios nem rastreamento.</li>
       <li>Tudo o que você digita fica <b>no seu computador ou no seu celular</b>. O desenvolvedor <b>não recebe, não vê e não guarda</b> nenhum dado seu.</li>
+      <li>Entrar com o Google é <b>opcional</b>. Se você entrar, os dados vão direto do seu aparelho para o <b>seu próprio Google Drive</b>, sem passar por nós.</li>
       <li>Se você escolher uma pasta do Dropbox, Google Drive ou OneDrive, a sincronização é feita <b>por esses serviços</b>, sob as regras deles.</li>
       <li>Você pode apagar tudo quando quiser, e as permissões do celular são opcionais.</li>
     </ul>
@@ -70,6 +71,7 @@
     <li><b>Trabalho e escala:</b> tipo de escala, horários, dia do salário, datas de início e observações. Servem para o calendário e para o alarme de trabalho.</li>
     <li><b>Quadro de Avisos:</b> o texto dos post-its que você cria.</li>
     <li><b>Personalização:</b> tema, cor do Esmerion, cores dos gráficos, plano de fundo (inclusive uma imagem sua), transparência, animações, modo do cabeçalho, formato do dock e, se você escolher, um arquivo de áudio para o alarme.</li>
+    <li><b>Usuário e senha locais (opcionais):</b> se você preferir não usar o Google, cria um usuário e uma senha que valem só naquele aparelho. A senha não é guardada, apenas um código derivado dela, usado para conferir a entrada. Nada disso é enviado para nós, para o Google Drive ou para outro aparelho.</li>
     <li><b>Configurações técnicas:</b> a pasta de dados escolhida, a versão instalada, preferências da janela, a data em que você aceitou esta política e se o tour guiado já foi visto. Servem para o app funcionar e se atualizar.</li>
   </ul>
   <p>O Esmerion <b>não coleta</b> localização, contatos, câmera, microfone, identificadores de publicidade, histórico de navegação nem dados de uso ou de falhas (“telemetria”).</p>
@@ -83,18 +85,30 @@
   <p>Não existe cópia dos seus dados em servidor nosso, porque o Esmerion <b>não tem servidor</b>. No celular, há uma exceção que depende de você: o backup do Android (veja a seção 5).</p>
 
   <h2>4. Sincronização entre desktop e celular</h2>
-  <p>O Esmerion não envia nada pela internet por conta própria. A troca de dados entre o computador e o celular acontece por <b>arquivos que você controla</b>:</p>
+  <p>Sem você escolher uma forma de sincronizar, nada sai do aparelho. A troca de dados entre o computador e o celular acontece de um destes jeitos:</p>
   <ul>
     <li>Você pode colocar a pasta de dados do desktop dentro de um serviço como <b>Dropbox, Google Drive ou OneDrive</b>. Quem copia os arquivos entre os aparelhos é esse serviço, sob a política de privacidade dele.</li>
     <li>No celular, para trazer dados do desktop, você escolhe os arquivos (planilha e <code>esmerion-data.json</code>) no seletor de arquivos do Android.</li>
     <li>Para mandar lançamentos ao desktop, o celular cria um arquivo <code>.json</code>. Você decide onde salvá-lo ou com qual aplicativo compartilhá-lo.</li>
   </ul>
+  <h3>Entrar com o Google (opcional)</h3>
+  <p>No Esmerion Desktop e no Esmerion Mobile para Android, você pode entrar com a sua conta Google para manter os aparelhos atualizados. Quando você faz isso:</p>
+  <ul>
+    <li><b>O que o Esmerion acessa:</b> só os arquivos que ele mesmo criou no seu Google Drive (permissão <code>drive.file</code>). Ele não vê os seus outros arquivos, e-mails, contatos ou fotos. Também lê o nome e o e-mail da conta, para mostrar com qual conta você entrou.</li>
+    <li><b>O que é gravado no Drive:</b> na pasta <code>Esmerion-Sincronização</code>, a planilha, o arquivo de configurações (perfis, fotos e personalização), os envios do celular e uma cópia de segurança dos dados do celular.</li>
+    <li><b>Para que serve:</b> somente para sincronizar e recuperar os seus dados entre os seus aparelhos. Não usamos esses dados para anúncios, não os vendemos, não os repassamos a ninguém e não os usamos para treinar inteligência artificial.</li>
+    <li><b>Por onde passa:</b> a comunicação é direta entre o seu aparelho e o Google, com conexão criptografada. O desenvolvedor não tem acesso à sua conta nem aos arquivos.</li>
+    <li><b>Senha:</b> você a digita na página ou na janela do próprio Google. O Esmerion nunca a vê. No computador, fica guardado um código de acesso, protegido pelo sistema quando ele oferece essa proteção. No celular, o acesso é administrado pelo Google Play Services.</li>
+    <li><b>Como parar:</b> use <b>Sair desta conta</b> em Ajustes. Para retirar a autorização de todos os aparelhos, abra <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">myaccount.google.com/connections</a>. Para apagar os dados da nuvem, exclua a pasta <code>Esmerion-Sincronização</code> no seu Google Drive.</li>
+  </ul>
+  <p>O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a>, inclusive os requisitos de Uso Limitado. No Google Drive, vale também a política de privacidade do Google.</p>
+
   <p>Ao usar um serviço de nuvem ou compartilhar um arquivo, você escolhe para quem ele vai. Recomendamos guardar a pasta de dados em um local de confiança, protegido por senha.</p>
 
   <h2>5. Conexões com a internet</h2>
   <ul>
-    <li><b>Esmerion Desktop:</b> funciona offline. A única conexão possível é o <b>download opcional da fonte de ícones</b>, feito só quando você clica no botão correspondente. O arquivo vem de repositórios públicos (unpkg.com ou cdn.jsdelivr.net), que recebem apenas o pedido técnico comum a qualquer download, como o endereço IP. Nenhum dado seu é enviado.</li>
-    <li><b>Esmerion Mobile:</b> funciona offline. A permissão de internet existe por padrão no Android, mas o app <b>não envia dados</b> a nenhum servidor.</li>
+    <li><b>Esmerion Desktop:</b> funciona offline. Se você entrar com o Google, ele se conecta ao Google para sincronizar (seção 4). Fora isso, a única conexão possível é o <b>download opcional da fonte de ícones</b>, feito só quando você clica no botão correspondente. O arquivo vem de repositórios públicos (unpkg.com ou cdn.jsdelivr.net), que recebem apenas o pedido técnico comum a qualquer download, como o endereço IP. Nenhum dado seu é enviado a eles.</li>
+    <li><b>Esmerion Mobile:</b> funciona offline. Ele só usa a internet se você entrar com o Google, para sincronizar com o seu Google Drive (seção 4).</li>
     <li><b>Web App:</b> os arquivos do aplicativo são baixados do site, hospedado no GitHub Pages, que recebe o pedido técnico comum a qualquer página, como o endereço IP. O que você cadastra fica no armazenamento do seu navegador e não é enviado ao site. No Chrome e no Edge do computador, ele só lê a pasta que você autorizar.</li>
 <li><b>Backup do Android:</b> se o backup do Google estiver ligado no seu celular, o próprio Android pode guardar uma cópia dos dados do Esmerion na <b>sua</b> conta Google, para restaurá-los em um aparelho novo. Quem faz isso é o Android, sob a política do Google; nós não temos acesso a essa cópia. Você pode desligar o backup nas configurações do celular.</li>
   </ul>
@@ -105,7 +119,7 @@
     <tr><td>Notificações</td><td>Mostrar o <b>alarme de trabalho</b> e lembretes que você configurar. Tudo é agendado no próprio celular.</td></tr>
     <tr><td>Alarmes e lembretes (horário exato)</td><td>Fazer o alarme tocar no horário certo, mesmo com o app fechado.</td></tr>
     <tr><td>Iniciar com o celular e manter o aparelho ativo</td><td>Reagendar o alarme depois que o celular reinicia e acordar o aparelho na hora do aviso. O Android concede estas duas sem perguntar.</td></tr>
-    <tr><td>Internet</td><td>Vem por padrão no Android. O app não a usa para enviar dados.</td></tr>
+    <tr><td>Internet</td><td>Sincronizar com o seu Google Drive, só se você entrar com o Google.</td></tr>
     <tr><td>Arquivos / Documentos</td><td>Salvar e ler os arquivos de troca com o desktop. Só é pedida no Android 12 ou anterior.</td></tr>
   </table></div>
   <p>Notificações, alarmes e arquivos são <b>opcionais</b>: você pode negar ou revogar nas configurações do Android, e só o recurso correspondente deixa de funcionar.</p>
@@ -114,7 +128,7 @@
   <ul>
     <li>Não vendemos, alugamos ou compartilhamos seus dados com ninguém.</li>
     <li>Não exibimos anúncios e não usamos ferramentas de análise, rastreamento ou perfil de comportamento.</li>
-    <li>Não acessamos seus dados remotamente, porque eles não saem do seu aparelho por nossa iniciativa.</li>
+    <li>Não acessamos seus dados remotamente, porque eles ficam no seu aparelho e, se você escolher, na sua própria nuvem.</li>
   </ul>
 
   <h2>8. Base legal (LGPD)</h2>
@@ -123,8 +137,8 @@
   <h2>9. Segurança</h2>
   <ul>
     <li>Os dados ficam no seu aparelho e na pasta que você escolheu. A proteção deles depende também da segurança do seu computador, celular e conta de nuvem: use senha ou bloqueio de tela e mantenha o sistema atualizado.</li>
-    <li>O Esmerion grava a planilha primeiro em um arquivo temporário, para reduzir o risco de corrompimento, e mantém uma Lixeira para lançamentos apagados. Ele <b>não faz cópias de segurança automáticas</b>: copie a pasta de dados de tempos em tempos.</li>
-    <li>A planilha e os arquivos de configuração <b>não são criptografados</b> pelo Esmerion.</li>
+    <li>O Esmerion grava a planilha primeiro em um arquivo temporário, para reduzir o risco de corrompimento, e mantém uma Lixeira para lançamentos apagados. Copie a pasta de dados de tempos em tempos: as cópias automáticas do Esmerion são poucas e não substituem um backup seu.</li>
+    <li>A senha local tranca o aplicativo, não os arquivos: a planilha e os arquivos de configuração <b>não são criptografados</b> pelo Esmerion.</li>
     <li>Se alguém tiver acesso ao seu aparelho ou à sua pasta de dados, poderá ver as informações. Não compartilhe a pasta com quem não deve vê-la.</li>
   </ul>
 
@@ -146,7 +160,7 @@
   <h2>13. Contato</h2>
   <p>Dúvidas sobre esta política ou sobre privacidade no Esmerion: <b>Rodolfo Viana Silva</b> — <a href="mailto:rodolfo@viana981.onmicrosoft.com" target="_blank" rel="noopener">rodolfo@viana981.onmicrosoft.com</a>.</p>
 
-  <footer>Esmerion — gerenciador financeiro pessoal, local e offline. Política de Privacidade, versão 1.1 — 23/12/2026. Desenvolvido por Rodolfo Viana Silva.</footer>
+  <footer>Esmerion — gerenciador financeiro pessoal, local e offline. Política de Privacidade, versão 1.2 — 23/12/2026. Desenvolvido por Rodolfo Viana Silva.</footer>
 </main>
 <script>
   // dentro do app: segue o tema escolhido (claro/escuro), passado como ?tema=claro|escuro

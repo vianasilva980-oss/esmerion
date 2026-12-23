@@ -20,7 +20,16 @@ mobile)
   [ -f "$D/app-release-unsigned.apk" ] || falha "gere o APK antes, na pasta android: ./gradlew assembleRelease"
   [ -f "$CH" ] || falha "falta a chave de assinatura em $CH. Veja 'Assinar o APK' no LEIA-ME.md."
   BT=$(ls -d "${ANDROID_HOME:-$HOME/Android/Sdk}"/build-tools/* 2>/dev/null | sort -V | tail -1); [ -n "$BT" ] || falha "não achei o build-tools do Android SDK. Defina ANDROID_HOME."
-  F="$D/Esmerion-$V.apk"; "$BT/zipalign" -f -p 4 "$D/app-release-unsigned.apk" "$F"; "$BT/apksigner" sign --ks "$CH" "$F"; "$BT/apksigner" verify "$F"
+  F="$D/Esmerion-$V.apk"; "$BT/zipalign" -f -p 4 "$D/app-release-unsigned.apk" "$F"; 
+  echo "Digite a senha da chave do APK. Ela não aparece na tela enquanto você digita."
+  OK=; for T in 1 2 3; do
+    "$BT/apksigner" sign --ks "$CH" "$F" 2>/tmp/esmerion-assinar.txt && { OK=1; break; }
+    grep -q "password was incorrect" /tmp/esmerion-assinar.txt || { cat /tmp/esmerion-assinar.txt >&2; falha "não consegui assinar o APK."; }
+    echo "Senha incorreta (tentativa $T de 3)."
+    grep -q "not ASCII" /tmp/esmerion-assinar.txt && echo "Entrou um acento ou caractere especial no que você digitou."
+  done
+  [ -n "$OK" ] || falha "a senha da chave não conferiu. Nada foi publicado. Rode de novo: ./publicar-versao.sh mobile"
+  "$BT/apksigner" verify "$F" >/dev/null 2>&1 || falha "a assinatura do APK não passou na verificação."
   LIDA=$("$BT/aapt2" dump badging "$F" | sed -nE "s/.*versionName='([^']+)'.*/\1/p" | head -1); [ "$LIDA" = "$V" ] || falha "o APK é da versão $LIDA, e o package.json diz $V. Gere o APK de novo."
   ARQS=("$F") ;;
 *) falha "diga qual aplicativo: ./publicar-versao.sh desktop  ou  ./publicar-versao.sh mobile" ;;

@@ -1,0 +1,9 @@
+Tela de entrada: entre com o Google ou crie um usuário e uma senha que valem só neste computador.
+Visual em vidro no programa todo. Em Personalização, escolha entre ultratransparente e fosco, com prévia; a escolha fica no perfil e vale também no celular.
+Entrar com o Google: use a mesma conta no computador e no celular e os dados se atualizam pelo seu próprio Google Drive.
+O botão Atualizar compara os dois lados: envia o que mudou aqui e traz o que mudou no outro aparelho.
+Se os dois lados mudarem, você escolhe quais dados usar, e a planilha trocada fica guardada em backups.
+Lançamentos editados ou excluídos no celular chegam ao computador; os excluídos vão para a Lixeira.
+A pasta do Dropbox, OneDrive ou outro serviço continua funcionando como antes.
+As fotos dos perfis aparecem inteiras nos círculos.
+A Política de Privacidade foi atualizada e será mostrada de novo.

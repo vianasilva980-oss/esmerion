@@ -1,0 +1,9 @@
+Tela de entrada: entre com o Google ou crie um usuário e uma senha que valem só neste celular.
+Visual em vidro no aplicativo todo. Em Personalização, escolha entre ultratransparente e fosco, com prévia; a escolha fica no perfil e vale também no computador.
+Entrar com o Google: use a mesma conta no celular e no computador e os dados se atualizam pelo seu próprio Google Drive.
+Puxe a tela para baixo ou toque em Atualizar: o Esmerion envia o que foi feito aqui e traz o que mudou no computador.
+Lançamentos do computador editados ou excluídos aqui também são enviados.
+Uma cópia dos dados do celular fica no seu Google Drive, para recuperar em um aparelho novo.
+O envio por arquivo e a pasta de outros serviços continuam funcionando.
+As fotos dos perfis aparecem inteiras nos círculos.
+A Política de Privacidade foi atualizada e será mostrada de novo.

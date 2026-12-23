@@ -22,7 +22,6 @@
         if (t === 'automatico') { try { resolved = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro'; } catch(e){ resolved='escuro'; } }
         if (resolved === 'claro') { document.documentElement.style.colorScheme='light'; document.documentElement.setAttribute('data-tema','claro'); }
         else { document.documentElement.style.colorScheme='dark'; document.documentElement.setAttribute('data-tema','escuro'); }
-        var v = parseInt(localStorage.getItem('gf-vidro-opacidade'),10); if(v>=0 && v<=100) document.documentElement.style.setProperty('--vidro-extra', v+'%');
         var a = localStorage.getItem('gf-cor-acento'); if(a) document.documentElement.style.setProperty('--cor-acento', a);
         var fModo = localStorage.getItem('gf-fundo-modo') || 'padrao';
         var fImg = localStorage.getItem('gf-fundo-img');
@@ -34,8 +33,8 @@
       } catch(e){}
     })();
     </script>
-    <script type="module" crossorigin src="./assets/index-CnclDp7T.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-eKG4ynMf.css">
+    <script type="module" crossorigin src="./assets/index-cnmPKKUa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DDLJburB.css">
   </head>
   <body>
     <div id="root"></div>
