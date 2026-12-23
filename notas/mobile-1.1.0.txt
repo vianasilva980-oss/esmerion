@@ -1,0 +1,7 @@
+O lançamento enviado continua no celular até aparecer na planilha do computador.
+Cópias de segurança automáticas no aparelho, com botão para restaurar em Ajustes.
+O backup agora é salvo em Documentos, na pasta Esmerion, e pode ser guardado também na nuvem.
+O celular envia ao computador só as configurações que você mudou nele, e mostra a lista antes de enviar.
+Aviso antes de atualizar da pasta, se houver mudanças ainda não enviadas.
+Poupança sem valor atual informado não aparece mais como prejuízo.
+O Desktop e o Mobile passam a usar o mesmo número de versão.

@@ -12,9 +12,16 @@ gh auth switch --user vianasilva980-oss   # conta do Esmerion
 ```
 O script mostra a conta e o endereço e pede confirmação. Para atualizar o site, rode de novo.
 
-## Publicar uma versão
+## Publicar tudo de uma vez
+O Desktop e o Mobile usam sempre **o mesmo número de versão**.
+```bash
+./mudar-versao.sh 1.1.1      # muda os dois e cria os arquivos de novidades para você preencher
+./publicar-tudo.sh           # gera o Web App, o APK e os instaladores e publica
+```
+
+## Publicar uma versão separada
 1. Gere os instaladores do Desktop ou o APK do Mobile.
-2. Escreva as novidades em `notas/desktop-1.0.20.txt` ou `notas/mobile-0.2.5.txt`, uma por linha.
+2. Escreva as novidades em `notas/desktop-1.1.1.txt` ou `notas/mobile-1.1.1.txt`, uma por linha.
 3. Rode `./publicar-versao.sh desktop` ou `./publicar-versao.sh mobile`.
 
 O script lê a versão do `package.json` e recusa as versões do Desktop até a 1.0.18, que levavam planilhas pessoais.

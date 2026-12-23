@@ -1,0 +1,5 @@
+Perfis, fotos e personalização protegidos: se o arquivo de configurações ficar incompleto, o Esmerion usa a cópia de segurança e nunca grava por cima.
+Configurações mudadas no celular são aplicadas sem apagar perfis, reativar cartões ou zerar a poupança.
+Antes de aplicar, a lista mostra o que vai mudar neste computador.
+Renomear uma conta também atualiza as transferências que têm essa conta como destino.
+O Desktop e o Mobile passam a usar o mesmo número de versão.
