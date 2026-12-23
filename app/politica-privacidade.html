@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Esmerion</title>
+<meta name="description" content="Política de Privacidade do Esmerion (Desktop e Mobile): gerenciador financeiro pessoal, local e offline.">
+<meta name="esmerion-politica-versao" content="1.1">
+<style>
+  :root{ --bg:#071422; --card:#0b2036; --txt:#e6eefb; --txt2:#b8c7de; --muted:#8aa0bf; --line:rgba(130,174,224,.18); --acc:#14b8a6; }
+  @media (prefers-color-scheme: light){ :root{ --bg:#f3f6fb; --card:#ffffff; --txt:#0f1f33; --txt2:#2c3f58; --muted:#5b6f8a; --line:rgba(15,31,51,.12); --acc:#0f8f82; } }
+  html[data-tema="claro"]{ --bg:#f3f6fb; --card:#ffffff; --txt:#0f1f33; --txt2:#2c3f58; --muted:#5b6f8a; --line:rgba(15,31,51,.12); --acc:#0f8f82; }
+  html[data-tema="escuro"]{ --bg:#071422; --card:#0b2036; --txt:#e6eefb; --txt2:#b8c7de; --muted:#8aa0bf; --line:rgba(130,174,224,.18); --acc:#14b8a6; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--txt); font:15px/1.65 "Inter","Segoe UI",Roboto,system-ui,-apple-system,sans-serif; }
+  main{ max-width:820px; margin:0 auto; padding:28px 20px 48px; }
+  header{ display:flex; align-items:center; gap:14px; margin-bottom:6px; }
+  .logo{ width:46px; height:46px; border-radius:14px; display:grid; place-items:center; font-weight:800; font-size:22px; color:#fff; background:linear-gradient(160deg,var(--acc),#1e40af); flex:none; }
+  h1{ font-size:26px; line-height:1.2; margin:0; }
+  .sub{ color:var(--muted); font-size:13.5px; margin:2px 0 0; }
+  .resumo{ background:var(--card); border:1px solid var(--line); border-left:4px solid var(--acc); border-radius:16px; padding:14px 18px; margin:22px 0 8px; }
+  .resumo ul{ margin:6px 0 0; padding-left:20px; }
+  h2{ font-size:18px; margin:30px 0 8px; padding-top:6px; }
+  h3{ font-size:15px; margin:18px 0 4px; }
+  p, li{ color:var(--txt2); }
+  ul{ padding-left:22px; }
+  li{ margin:3px 0; }
+  b{ color:var(--txt); }
+  table{ width:100%; border-collapse:collapse; margin:10px 0; font-size:14px; }
+  th, td{ text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); color:var(--txt2); }
+  th{ color:var(--txt); font-weight:700; background:var(--card); }
+  .tbl{ overflow-x:auto; border:1px solid var(--line); border-radius:12px; }
+  a{ color:var(--acc); }
+  code{ font-size:13px; background:var(--card); border:1px solid var(--line); border-radius:6px; padding:1px 5px; }
+  @media (max-width:520px){ main{ padding:18px 14px 36px; } h1{ font-size:21px; } header{ align-items:flex-start; } .logo{ width:40px; height:40px; font-size:19px; } }
+  footer{ margin-top:36px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">E</div>
+    <div>
+      <h1>Política de Privacidade — Esmerion</h1>
+      <p class="sub">Esmerion Desktop (Windows/Linux) e Esmerion Mobile (Android) · Versão 1.1 · Vigente desde 23 de dezembro de 2026</p>
+    </div>
+  </header>
+
+  <div class="resumo">
+    <b>Resumo em poucas linhas</b>
+    <ul>
+      <li>O Esmerion é um gerenciador financeiro <b>pessoal, local e offline</b>. Não tem conta, login, servidor, anúncios nem rastreamento.</li>
+      <li>Tudo o que você digita fica <b>no seu computador ou no seu celular</b>. O desenvolvedor <b>não recebe, não vê e não guarda</b> nenhum dado seu.</li>
+      <li>Se você escolher uma pasta do Dropbox, Google Drive ou OneDrive, a sincronização é feita <b>por esses serviços</b>, sob as regras deles.</li>
+      <li>Você pode apagar tudo quando quiser, e as permissões do celular são opcionais.</li>
+    </ul>
+  </div>
+
+  <h2>1. Quem somos e a quem esta política se aplica</h2>
+  <p>Esta política vale para os aplicativos <b>Esmerion Desktop</b> e <b>Esmerion Mobile</b>, chamados aqui de “Esmerion”. São projetos independentes de uso pessoal e familiar, pensados, elaborados e mantidos por <b>Rodolfo Viana Silva</b> (“desenvolvedor” ou “nós”). Nela explicamos quais informações o Esmerion usa, onde elas ficam, o que nunca fazemos com elas e quais são os seus direitos, de acordo com a <b>Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD)</b>.</p>
+
+  <h3>Desenvolvimento com inteligência artificial</h3>
+  <p>O código do Esmerion foi escrito com a ajuda de ferramentas de inteligência artificial (<b>OpenCode, Claude, ChatGPT e Gemini</b>), sob a orientação e a validação do desenvolvedor. Essas ferramentas foram usadas só para <b>criar o programa</b>. Elas <b>não fazem parte dos aplicativos</b>, não são acionadas quando você usa o Esmerion e <b>não recebem nenhum dado seu</b>.</p>
+
+  <h2>2. Que informações o Esmerion usa</h2>
+  <p>O Esmerion só trabalha com o que <b>você mesmo cadastra</b> nele:</p>
+  <ul>
+    <li><b>Perfis:</b> nome do perfil e, se você quiser, uma foto.</li>
+    <li><b>Dados financeiros:</b> lançamentos (data, tipo, valor, descrição, conta, categoria, forma de pagamento e status), contas e saldos iniciais, categorias, orçamento, cartões e poupança/rendimentos. Os cartões têm só nome, tipo, limite e dias de fechamento e vencimento. O Esmerion <b>não pede nem guarda número de cartão, senha ou dados bancários</b>.</li>
+    <li><b>Trabalho e escala:</b> tipo de escala, horários, dia do salário, datas de início e observações. Servem para o calendário e para o alarme de trabalho.</li>
+    <li><b>Quadro de Avisos:</b> o texto dos post-its que você cria.</li>
+    <li><b>Personalização:</b> tema, cor do Esmerion, cores dos gráficos, plano de fundo (inclusive uma imagem sua), transparência, animações, modo do cabeçalho, formato do dock e, se você escolher, um arquivo de áudio para o alarme.</li>
+    <li><b>Configurações técnicas:</b> a pasta de dados escolhida, a versão instalada, preferências da janela, a data em que você aceitou esta política e se o tour guiado já foi visto. Servem para o app funcionar e se atualizar.</li>
+  </ul>
+  <p>O Esmerion <b>não coleta</b> localização, contatos, câmera, microfone, identificadores de publicidade, histórico de navegação nem dados de uso ou de falhas (“telemetria”).</p>
+
+  <h2>3. Onde os dados ficam</h2>
+  <div class="tbl"><table>
+    <tr><th>Aplicativo</th><th>Onde ficam</th></tr>
+    <tr><td><b>Esmerion Desktop</b></td><td>Na <b>pasta de dados que você escolhe</b>: a planilha <code>.xlsx</code>, o arquivo de configurações <code>esmerion-data.json</code> (perfis, fotos e personalização), a subpasta <code>mobile/</code> com os lançamentos enviados pelo celular. O programa também lê os arquivos enviados pelo celular que estiverem em <code>Documentos/Esmerion</code>. Também há configurações locais do programa na pasta de usuário do sistema.</td></tr>
+    <tr><td><b>Esmerion Mobile</b></td><td>No <b>armazenamento interno do próprio app</b> no celular (banco de dados local), além dos arquivos que você mesmo salvar ou compartilhar, como em <code>Documentos/Esmerion</code>.</td></tr>
+  </table></div>
+  <p>Não existe cópia dos seus dados em servidor nosso, porque o Esmerion <b>não tem servidor</b>. No celular, há uma exceção que depende de você: o backup do Android (veja a seção 5).</p>
+
+  <h2>4. Sincronização entre desktop e celular</h2>
+  <p>O Esmerion não envia nada pela internet por conta própria. A troca de dados entre o computador e o celular acontece por <b>arquivos que você controla</b>:</p>
+  <ul>
+    <li>Você pode colocar a pasta de dados do desktop dentro de um serviço como <b>Dropbox, Google Drive ou OneDrive</b>. Quem copia os arquivos entre os aparelhos é esse serviço, sob a política de privacidade dele.</li>
+    <li>No celular, para trazer dados do desktop, você escolhe os arquivos (planilha e <code>esmerion-data.json</code>) no seletor de arquivos do Android.</li>
+    <li>Para mandar lançamentos ao desktop, o celular cria um arquivo <code>.json</code>. Você decide onde salvá-lo ou com qual aplicativo compartilhá-lo.</li>
+  </ul>
+  <p>Ao usar um serviço de nuvem ou compartilhar um arquivo, você escolhe para quem ele vai. Recomendamos guardar a pasta de dados em um local de confiança, protegido por senha.</p>
+
+  <h2>5. Conexões com a internet</h2>
+  <ul>
+    <li><b>Esmerion Desktop:</b> funciona offline. A única conexão possível é o <b>download opcional da fonte de ícones</b>, feito só quando você clica no botão correspondente. O arquivo vem de repositórios públicos (unpkg.com ou cdn.jsdelivr.net), que recebem apenas o pedido técnico comum a qualquer download, como o endereço IP. Nenhum dado seu é enviado.</li>
+    <li><b>Esmerion Mobile:</b> funciona offline. A permissão de internet existe por padrão no Android, mas o app <b>não envia dados</b> a nenhum servidor.</li>
+    <li><b>Web App:</b> os arquivos do aplicativo são baixados do site, hospedado no GitHub Pages, que recebe o pedido técnico comum a qualquer página, como o endereço IP. O que você cadastra fica no armazenamento do seu navegador e não é enviado ao site. No Chrome e no Edge do computador, ele só lê a pasta que você autorizar.</li>
+<li><b>Backup do Android:</b> se o backup do Google estiver ligado no seu celular, o próprio Android pode guardar uma cópia dos dados do Esmerion na <b>sua</b> conta Google, para restaurá-los em um aparelho novo. Quem faz isso é o Android, sob a política do Google; nós não temos acesso a essa cópia. Você pode desligar o backup nas configurações do celular.</li>
+  </ul>
+
+  <h2>6. Permissões do celular (Android)</h2>
+  <div class="tbl"><table>
+    <tr><th>Permissão</th><th>Para que serve</th></tr>
+    <tr><td>Notificações</td><td>Mostrar o <b>alarme de trabalho</b> e lembretes que você configurar. Tudo é agendado no próprio celular.</td></tr>
+    <tr><td>Alarmes e lembretes (horário exato)</td><td>Fazer o alarme tocar no horário certo, mesmo com o app fechado.</td></tr>
+    <tr><td>Iniciar com o celular e manter o aparelho ativo</td><td>Reagendar o alarme depois que o celular reinicia e acordar o aparelho na hora do aviso. O Android concede estas duas sem perguntar.</td></tr>
+    <tr><td>Internet</td><td>Vem por padrão no Android. O app não a usa para enviar dados.</td></tr>
+    <tr><td>Arquivos / Documentos</td><td>Salvar e ler os arquivos de troca com o desktop. Só é pedida no Android 12 ou anterior.</td></tr>
+  </table></div>
+  <p>Notificações, alarmes e arquivos são <b>opcionais</b>: você pode negar ou revogar nas configurações do Android, e só o recurso correspondente deixa de funcionar.</p>
+
+  <h2>7. O que nunca fazemos</h2>
+  <ul>
+    <li>Não vendemos, alugamos ou compartilhamos seus dados com ninguém.</li>
+    <li>Não exibimos anúncios e não usamos ferramentas de análise, rastreamento ou perfil de comportamento.</li>
+    <li>Não acessamos seus dados remotamente, porque eles não saem do seu aparelho por nossa iniciativa.</li>
+  </ul>
+
+  <h2>8. Base legal (LGPD)</h2>
+  <p>Os dados são tratados <b>no seu próprio aparelho</b> para uma única finalidade: permitir que você organize suas finanças pessoais e familiares. O uso pessoal por você, para fins não econômicos, está fora da aplicação da LGPD (art. 4º, I). Mesmo assim, seguimos os princípios da lei: finalidade, necessidade, transparência e segurança. O aceite desta política, pedido no primeiro uso, registra que você foi informado de como o Esmerion funciona.</p>
+
+  <h2>9. Segurança</h2>
+  <ul>
+    <li>Os dados ficam no seu aparelho e na pasta que você escolheu. A proteção deles depende também da segurança do seu computador, celular e conta de nuvem: use senha ou bloqueio de tela e mantenha o sistema atualizado.</li>
+    <li>O Esmerion grava a planilha primeiro em um arquivo temporário, para reduzir o risco de corrompimento, e mantém uma Lixeira para lançamentos apagados. Ele <b>não faz cópias de segurança automáticas</b>: copie a pasta de dados de tempos em tempos.</li>
+    <li>A planilha e os arquivos de configuração <b>não são criptografados</b> pelo Esmerion.</li>
+    <li>Se alguém tiver acesso ao seu aparelho ou à sua pasta de dados, poderá ver as informações. Não compartilhe a pasta com quem não deve vê-la.</li>
+  </ul>
+
+  <h2>10. Seus direitos e como apagar os dados</h2>
+  <p>Como os dados são seus e estão com você, você exerce os direitos da LGPD diretamente:</p>
+  <ul>
+    <li><b>Acessar e levar:</b> abra a planilha <code>.xlsx</code> no Excel ou LibreOffice, ou exporte um backup em JSON ou <code>.xlsx</code> pelo app.</li>
+    <li><b>Corrigir:</b> edite qualquer informação no próprio app.</li>
+    <li><b>Apagar:</b> exclua lançamentos e perfis, esvazie a Lixeira, use <b>“Restaurar inicial”</b> no celular, apague a pasta de dados do desktop ou desinstale os apps. Desinstalar o Esmerion Mobile apaga os dados guardados dentro dele. Arquivos que você salvou em outros lugares, como a nuvem ou o backup do Google, precisam ser apagados lá.</li>
+    <li><b>Revogar permissões:</b> nas configurações do Android, a qualquer momento.</li>
+  </ul>
+
+  <h2>11. Crianças e adolescentes</h2>
+  <p>O Esmerion é destinado ao controle financeiro de adultos e famílias. Não é dirigido a crianças, e não coletamos dados de ninguém, de qualquer idade.</p>
+
+  <h2>12. Alterações desta política</h2>
+  <p>Se esta política mudar, a nova versão aparecerá nos apps e você será convidado a ler e aceitar de novo. A data e o número da versão ficam no topo desta página.</p>
+
+  <h2>13. Contato</h2>
+  <p>Dúvidas sobre esta política ou sobre privacidade no Esmerion: <b>Rodolfo Viana Silva</b> — <a href="mailto:rodolfo@viana981.onmicrosoft.com" target="_blank" rel="noopener">rodolfo@viana981.onmicrosoft.com</a>.</p>
+
+  <footer>Esmerion — gerenciador financeiro pessoal, local e offline. Política de Privacidade, versão 1.1 — 23/12/2026. Desenvolvido por Rodolfo Viana Silva.</footer>
+</main>
+<script>
+  // dentro do app: segue o tema escolhido (claro/escuro), passado como ?tema=claro|escuro
+  try{ var t=new URLSearchParams(location.search).get('tema'); if(t==='claro'||t==='escuro') document.documentElement.setAttribute('data-tema', t); }catch(e){}
+</script>
+</body>
+</html>

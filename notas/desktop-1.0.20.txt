@@ -1,0 +1,1 @@
+Passo a passo ilustrado em Lançamento do Mobile, para receber lançamentos pelo Dropbox, Google Drive, OneDrive ou outra nuvem.

@@ -19,6 +19,13 @@ O script mostra a conta e o endereço e pede confirmação. Para atualizar o sit
 
 O script lê a versão do `package.json` e recusa as versões do Desktop até a 1.0.18, que levavam planilhas pessoais.
 
+## Web App
+A pasta `app/` é o Esmerion Mobile em versão web. Não edite nada nela. Depois de mudar o Mobile, gere de novo e publique o site:
+```bash
+cd "../ESMERION MOBILE" && npm run webapp
+cd ../SITE && ./publicar-site.sh
+```
+
 ## Assinar o APK
 Crie a chave **uma única vez** e guarde uma cópia dela e da senha em lugar seguro. Sem a mesma chave, ninguém consegue atualizar o aplicativo por cima do antigo.
 ```bash

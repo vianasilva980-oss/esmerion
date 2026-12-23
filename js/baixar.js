@@ -6,7 +6,7 @@ const REPO = '';
   const $ = id => document.getElementById(id), host = location.hostname;
   const dono = host.endsWith('.github.io') ? host.split('.')[0] : '';
   const repo = REPO || (dono && dono + '/' + (location.pathname.split('/').filter(x => x && !x.endsWith('.html'))[0] || host));
-  const ua = navigator.userAgent, meu = /Android/i.test(ua) ? 'android' : /Windows/i.test(ua) ? 'windows' : /Linux/i.test(ua) ? 'linux' : '';
+  const ua = navigator.userAgent, meu = /iPhone|iPad/i.test(ua) ? 'iphone' : /Android/i.test(ua) ? 'android' : /Windows/i.test(ua) ? 'windows' : /Linux/i.test(ua) ? 'linux' : '';
   const SIS = [
     { id: 'windows', nome: 'Windows', info: 'Windows 10 ou 11, 64 bits', app: 'desktop', tipos: [['.exe', 'Baixar para Windows']] },
     { id: 'linux', nome: 'Linux', info: 'Ubuntu, Debian, Mint e outras, 64 bits', app: 'desktop', tipos: [['.deb', 'Baixar .deb'], ['.appimage', 'AppImage'], ['.snap', 'Snap']] },
