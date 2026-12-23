@@ -1,0 +1,5 @@
+Navegação nova: dock flutuante com curvatura da borda ajustável em Personalização.
+Tour guiado na primeira abertura, com a lista dos primeiros passos.
+O calendário da escala já aparece ao abrir Definições Trabalhistas.
+O jogo Jornada do Esmerion foi retirado.
+Política de Privacidade atualizada para a versão 1.1.
