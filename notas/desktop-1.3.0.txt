@@ -1,0 +1,5 @@
+Entrar com a Microsoft: além do Google, agora você pode usar a sua conta da Microsoft e o seu OneDrive.
+No OneDrive, o Esmerion só enxerga a pasta dele, em Aplicativos.
+Use a mesma conta no computador e no celular. Para trocar de conta, saia em Ajustes e entre com a outra.
+Quem já entrou com o Google continua conectado, sem fazer nada.
+A Política de Privacidade foi atualizada e será mostrada de novo.
