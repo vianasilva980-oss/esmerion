@@ -1,0 +1,2 @@
+Ícone novo do Esmerion.
+O Esmerion avisa quando há versão nova, mostra as novidades e baixa para instalar. Fica em Ajustes, Atualizações, e dá para desligar o aviso.

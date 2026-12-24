@@ -1,0 +1,9 @@
+Paisagens: cada uma das 10 cores agora tem o seu plano de fundo, com tema claro e escuro. Troque a cor em Personalização e o fundo troca junto, ou fixe a paisagem que preferir.
+O botão Voltar do Android agora volta para a tela anterior e fecha as janelas abertas. No início, deixa o Esmerion em segundo plano.
+Baixar e enviar a planilha: em Ajustes, salve uma cópia ou mande pelo WhatsApp ou por e-mail.
+Ícone novo do Esmerion.
+Animação de abertura: o nome Esmerion vira o logotipo. Dá para ver de novo ou desligar em Personalização.
+Widget de lançamento rápido: anote uma despesa ou receita direto da tela inicial. Coloque em Ajustes, Lançamento rápido.
+A tela Sobre foi reorganizada, e Mais detalhes voltou a ficar legível.
+O tour foi atualizado com as novidades. Para ver, abra Sobre e toque em Fazer o tour.
+O contato do projeto agora é pela página do GitHub.

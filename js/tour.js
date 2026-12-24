@@ -4,13 +4,35 @@ const PASSOS = {
   {
    "i": "d-ajustes",
    "r": [
-    3,
-    14.99,
-    93.17,
-    46.15
+    2.61,
+    13.26,
+    94.06,
+    18.24
    ],
-   "t": "Tudo começa pela pasta de dados",
-   "p": "Na primeira abertura você cria uma pasta nova ou conecta a que já usa. Nela ficam a planilha, os perfis e a aparência."
+   "t": "Entre com a sua conta",
+   "p": "Google ou Microsoft, a mesma no computador e no celular. A planilha fica na sua nuvem e os dois gravam nela. Quem prefere o Dropbox escolhe uma pasta de dados."
+  },
+  {
+   "i": "d-ajustes",
+   "r": [
+    2.61,
+    33.1,
+    94.06,
+    19.19
+   ],
+   "t": "Baixe ou envie a planilha",
+   "p": "Salve uma cópia para abrir no Excel ou mande pelo WhatsApp ou por e-mail."
+  },
+  {
+   "i": "d-ajustes",
+   "r": [
+    2.61,
+    53.6,
+    94.06,
+    30.41
+   ],
+   "t": "Um backup por dia",
+   "p": "O Esmerion guarda as cópias na sua nuvem, e você volta para qualquer uma pela data."
   },
   {
    "i": "d-dashboard",
@@ -130,8 +152,19 @@ const PASSOS = {
     94,
     71.39
    ],
-   "t": "Receba o que foi lançado no celular",
-   "p": "Os arquivos enviados pelo telefone aparecem aqui. Você confere e inclui na planilha, sem duplicar."
+   "t": "Usa o Dropbox? Receba por aqui",
+   "p": "Sem a conta conectada, os arquivos enviados pelo celular aparecem nesta tela. Você confere e inclui na planilha, sem duplicar."
+  },
+  {
+   "i": "d-paisagens",
+   "r": [
+    50.2,
+    11,
+    48,
+    55
+   ],
+   "t": "Uma paisagem para cada cor",
+   "p": "São dez cores, cada uma com o seu fundo claro e escuro. Trocou a cor, o fundo troca junto."
   },
   {
    "i": "d-personalizacao",
@@ -207,10 +240,32 @@ const PASSOS = {
     4.44,
     10.28,
     91.11,
-    69.28
+    32
    ],
-   "t": "Traga os dados do computador",
-   "p": "Conecte a planilha e as configurações da mesma pasta usada no Esmerion Desktop. Um resumo aparece antes de trocar qualquer dado."
+   "t": "A mesma planilha do computador",
+   "p": "Entre com a mesma conta, e o celular grava direto na planilha. O que mudou no computador também vem para cá."
+  },
+  {
+   "i": "m-ajustes",
+   "r": [
+    4.44,
+    53,
+    91.11,
+    37
+   ],
+   "t": "Backup e convite",
+   "p": "O backup é feito de madrugada. Com o Google, dá para convidar outra pessoa para a mesma planilha."
+  },
+  {
+   "i": "m-widget",
+   "r": [
+    4.44,
+    10.28,
+    91.11,
+    23.82
+   ],
+   "t": "Lance sem abrir o aplicativo",
+   "p": "Coloque o widget na tela inicial e anote a despesa ali mesmo. Ela entra na planilha quando você abrir o Esmerion."
   },
   {
    "i": "m-enviar",
@@ -220,8 +275,8 @@ const PASSOS = {
     91.11,
     86.72
    ],
-   "t": "Envie de volta ao computador",
-   "p": "Selecione os lançamentos novos e salve o arquivo na pasta de dados. Reenviar o mesmo lançamento não duplica."
+   "t": "Usa o Dropbox? Envie por aqui",
+   "p": "Sem a conta conectada, selecione os lançamentos novos e salve o arquivo na pasta de dados. Reenviar o mesmo lançamento não duplica."
   },
   {
    "i": "m-trabalho",

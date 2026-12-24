@@ -1,0 +1,5 @@
+Ícone novo do Esmerion.
+Widget de lançamento rápido: anote uma despesa ou receita direto da tela inicial. Coloque em Ajustes, Lançamento rápido.
+O Esmerion avisa quando há versão nova, mostra as novidades e baixa para instalar. Fica em Ajustes, Atualizações, e dá para desligar o aviso.
+O Android pede a sua confirmação antes de instalar.
+A tela Sobre foi reorganizada, e Mais detalhes voltou a ficar legível.

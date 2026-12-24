@@ -15,7 +15,7 @@
   body{ margin:0; background:var(--bg); color:var(--txt); font:15px/1.65 "Inter","Segoe UI",Roboto,system-ui,-apple-system,sans-serif; }
   main{ max-width:820px; margin:0 auto; padding:28px 20px 48px; }
   header{ display:flex; align-items:center; gap:14px; margin-bottom:6px; }
-  .logo{ width:46px; height:46px; border-radius:14px; display:grid; place-items:center; font-weight:800; font-size:22px; color:#fff; background:linear-gradient(160deg,var(--acc),#1e40af); flex:none; }
+  .logo{ width:46px; height:46px; flex:none; }
   h1{ font-size:26px; line-height:1.2; margin:0; }
   .sub{ color:var(--muted); font-size:13.5px; margin:2px 0 0; }
   .resumo{ background:var(--card); border:1px solid var(--line); border-left:4px solid var(--acc); border-radius:16px; padding:14px 18px; margin:22px 0 8px; }
@@ -39,7 +39,7 @@
 <body>
 <main>
   <header>
-    <div class="logo" aria-hidden="true">E</div>
+    <svg class="logo" aria-hidden="true" viewBox="18 18 72 72"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="18" y1="18" x2="90" y2="90"><stop offset="0" stop-color="#13b893"/><stop offset="1" stop-color="#056a68"/></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="17" fill="url(#g)"/><path d="M35.5 31H72.5A3.5 3.5 0 0 1 76 34.500V38.500A3.5 3.5 0 0 1 72.500 42H43V48.500H61.500A3.5 3.5 0 0 1 65 52V56A3.5 3.5 0 0 1 61.500 59.500H43V66H50.500A3.5 3.5 0 0 1 54 69.500V73.500A3.5 3.5 0 0 1 50.500 77H35.500A3.5 3.5 0 0 1 32 73.500V34.500A3.5 3.5 0 0 1 35.500 31Z" fill="#fff"/><circle cx="68" cy="71.500" r="6.300" fill="#ffc219"/></svg>
     <div>
       <h1>Política de Privacidade — Esmerion</h1>
       <p class="sub">Esmerion Desktop (Windows/Linux) e Esmerion Mobile (Android) · Versão 1.6 · Vigente desde 24 de dezembro de 2026</p>
@@ -182,7 +182,7 @@
   <p>Se esta política mudar, a nova versão aparecerá nos apps e você será convidado a ler e aceitar de novo. A data e o número da versão ficam no topo desta página.</p>
 
   <h2>13. Contato</h2>
-  <p>Dúvidas sobre esta política ou sobre privacidade no Esmerion: <b>Rodolfo Viana Silva</b> — <a href="mailto:rodolfo@viana981.onmicrosoft.com" target="_blank" rel="noopener">rodolfo@viana981.onmicrosoft.com</a>.</p>
+  <p>Dúvidas sobre esta política ou sobre privacidade no Esmerion: <b>Rodolfo Viana Silva</b> — <a href="https://github.com/vianasilva980-oss" target="_blank" rel="noopener">github.com/vianasilva980-oss</a>. Para escrever, abra uma mensagem em <a href="https://github.com/vianasilva980-oss/esmerion/issues" target="_blank" rel="noopener">github.com/vianasilva980-oss/esmerion/issues</a>. Essa página é pública: não coloque dados pessoais nem financeiros.</p>
 
   <footer>Esmerion — gerenciador financeiro pessoal, local e offline. Política de Privacidade, versão 1.6 — 24/12/2026. Desenvolvido por Rodolfo Viana Silva.</footer>
 </main>
