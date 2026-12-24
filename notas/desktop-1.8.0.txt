@@ -1,0 +1,10 @@
+Os ícones do dock crescem ao passar o mouse, como no macOS. Dá para desligar em Personalização, Dock.
+Mesma versão do celular, que recebeu a edição da foto do perfil.
+Backup na nuvem: uma cópia da planilha e das configurações por dia, semana ou mês, no seu Google Drive ou OneDrive. Fica em Ajustes.
+Você escolhe quantas cópias guardar e pode voltar para qualquer uma delas, pela data.
+No computador, o backup é feito ao abrir o Esmerion.
+O computador e o celular gravam na mesma planilha, no Google Drive ou no OneDrive. Não é mais preciso incluir os lançamentos do celular.
+Se dois aparelhos gravarem no mesmo instante, as duas versões são juntadas.
+Lançamento do Mobile continua valendo para quem usa Dropbox ou outra nuvem.
+O convite para usar a planilha com outra pessoa também pode ser aceito no Android.
+A Política de Privacidade foi atualizada e será mostrada de novo.
