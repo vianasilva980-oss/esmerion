@@ -1,0 +1,14 @@
+Convide outra pessoa para usar a mesma planilha, cada uma com a própria conta do Google. Fica em Ajustes, Convidar pessoa.
+O convite é um link, que só funciona com o e-mail convidado. Você pode remover o acesso quando quiser.
+Perfil, foto e post-its de cada pessoa continuam particulares.
+Os lançamentos feitos em computadores diferentes são juntados sozinhos, sem você ter que escolher um lado.
+Se os dois mudarem a mesma informação, vale a mais recente. Se um excluir e o outro editar, o lançamento fica.
+Antes de juntar, as planilhas originais são guardadas em backups.
+Abrir o Esmerion de novo mostra a janela que já estava aberta.
+A Política de Privacidade foi atualizada e será mostrada de novo.
+O tema automático acompanha o sistema também nos gráficos.
+Ajustar a curvatura do dock não redesenha mais a janela inteira.
+O mascote saiu do programa, e a cor continua à sua escolha em Personalização.
+O dock tem transparência própria, separada da do aplicativo, e um vidro novo. Fica em Personalização, Dock.
+Mudar a transparência não faz mais a tela piscar.
+Três tipos de vidro: Desfocado, Líquido e Simples. No Líquido, a borda curva o que passa atrás. Fica em Personalização, Tipo de vidro.

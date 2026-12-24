@@ -1,0 +1,11 @@
+Mesma versão do computador, que agora permite usar a planilha com outra pessoa.
+Quem aceitou um convite no computador só precisa entrar aqui com a mesma conta do Google.
+A Política de Privacidade foi atualizada e será mostrada de novo.
+O aplicativo usa a tela toda: os quadros passam por trás da hora e dos ícones do Android.
+O tema automático muda junto com o tema do Android, na hora.
+A tela não pisca mais ao ajustar o dock e as cores.
+O vidro ficou mais leve, e o texto atrás do cabeçalho não atrapalha a leitura.
+O mascote saiu do aplicativo, e a cor continua à sua escolha em Personalização.
+O dock tem transparência própria, separada da do aplicativo, e um vidro novo. Fica em Personalização, Dock.
+Mudar a transparência não faz mais a tela piscar.
+Três tipos de vidro: Desfocado, Líquido e Simples. No Líquido, a borda curva o que passa atrás. Fica em Personalização, Tipo de vidro.

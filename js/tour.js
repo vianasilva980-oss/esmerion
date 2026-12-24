@@ -136,10 +136,10 @@ const PASSOS = {
   {
    "i": "d-personalizacao",
    "r": [
-    3,
-    41.58,
-    93.17,
-    27.41
+    2.61,
+    35,
+    94.06,
+    39.19
    ],
    "t": "Deixe com a sua cara",
    "p": "Tema, cores, fundo e a curvatura do dock. Tudo fica salvo no seu perfil."
@@ -238,9 +238,9 @@ const PASSOS = {
    "i": "m-personalizacao",
    "r": [
     4.44,
-    37.75,
+    10.55,
     91.11,
-    34.78
+    56.16
    ],
    "t": "Escolha a forma do dock",
    "p": "De reta a cápsula, com ajuste fino, como no computador."

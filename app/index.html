@@ -19,7 +19,9 @@
       try {
         var t = localStorage.getItem('gf-tema') || 'escuro';
         var resolved = t;
-        if (t === 'automatico') { try { resolved = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro'; } catch(e){ resolved='escuro'; } }
+        var A = window.EsmerionAndroid; // aplicativo instalado: tema e barras vêm do Android (src/sistema.ts)
+        if (A) { document.documentElement.style.setProperty('--sat', A.topo() + 'px'); document.documentElement.style.setProperty('--sab', A.base() + 'px'); }
+        if (t === 'auto' || t === 'automatico') { try { resolved = (A ? A.escuro() : window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'escuro' : 'claro'; } catch(e){ resolved='escuro'; } }
         if (resolved === 'claro') { document.documentElement.style.colorScheme='light'; document.documentElement.setAttribute('data-tema','claro'); }
         else { document.documentElement.style.colorScheme='dark'; document.documentElement.setAttribute('data-tema','escuro'); }
         var a = localStorage.getItem('gf-cor-acento'); if(a) document.documentElement.style.setProperty('--cor-acento', a);
@@ -33,8 +35,8 @@
       } catch(e){}
     })();
     </script>
-    <script type="module" crossorigin src="./assets/index-Qc5laLI3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DDLJburB.css">
+    <script type="module" crossorigin src="./assets/index-B3kx5ygP.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BKung18H.css">
   </head>
   <body>
     <div id="root"></div>
