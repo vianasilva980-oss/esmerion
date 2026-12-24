@@ -10,7 +10,7 @@ const REPO = '';
   const SIS = [
     { id: 'windows', nome: 'Windows', info: 'Windows 10 ou 11, 64 bits', app: 'desktop', tipos: [['.exe', 'Baixar para Windows']] },
     { id: 'linux', nome: 'Linux', info: 'Ubuntu, Debian, Mint e outras, 64 bits', app: 'desktop', tipos: [['.deb', 'Baixar .deb'], ['.appimage', 'AppImage'], ['.snap', 'Snap']] },
-    { id: 'android', nome: 'Android', info: 'Android 5.1 ou mais novo', app: 'mobile', tipos: [['.apk', 'Baixar APK']] },
+    { id: 'android', nome: 'Android', info: 'Android 6 ou mais novo', app: 'mobile', tipos: [['.apk', 'Baixar APK']] },
   ];
   const el = (t, txt, a = {}) => { const e = document.createElement(t); if (txt) e.textContent = txt; Object.entries(a).forEach(([k, v]) => e.setAttribute(k, v)); return e; };
   const mb = n => (n / 1048576).toLocaleString('pt-BR', { maximumFractionDigits: 0 }) + ' MB';

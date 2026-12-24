@@ -5,7 +5,8 @@
     $('titulo').textContent = 'Este convite não está completo'; $('lead').textContent = 'Peça para a pessoa enviar o link de novo e abra o endereço inteiro.'; $('aceitar').hidden = true; return;
   }
   $('abrir').href = 'esmerion-convite://aceitar/' + id;
-  if (/Android|iPhone|iPad/i.test(navigator.userAgent)) { $('celular').hidden = false; $('abrir').hidden = true; }
+  if (/Android/i.test(navigator.userAgent)) $('celular').hidden = false;
+  if (/iPhone|iPad/i.test(navigator.userAgent)) { $('iphone').hidden = false; $('abrir').hidden = true; }
   $('copiar').onclick = async e => {
     const b = e.currentTarget;
     try { await navigator.clipboard.writeText(location.href); b.textContent = 'Copiado'; }

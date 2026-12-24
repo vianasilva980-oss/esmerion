@@ -1,0 +1,10 @@
+Backup na nuvem: uma cópia da planilha e das configurações por dia, semana ou mês, no seu Google Drive ou OneDrive. Fica em Ajustes.
+Você escolhe quantas cópias guardar e pode voltar para qualquer uma delas, pela data.
+No celular, o backup é feito de madrugada, mesmo com o aplicativo fechado, e pode usar só o Wi-Fi.
+O que você faz no celular é gravado direto na planilha, no Google Drive ou no OneDrive, sem passar pelo computador.
+Antes de cada gravação, a planilha anterior é guardada na pasta copias-da-planilha.
+Se o computador e o celular mudarem ao mesmo tempo, as mudanças são juntadas.
+Quem usa só o celular pode criar a planilha na nuvem, em Ajustes.
+Convide outra pessoa ou aceite um convite pelo celular, com a conta do Google.
+Agora é preciso Android 6 ou mais novo.
+A Política de Privacidade foi atualizada e será mostrada de novo.
